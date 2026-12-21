@@ -1,0 +1,36 @@
+src/main/acp/launch/acp-instructions.ts
+  h_2ad930a47f0f31 64,117
+src/main/acp/session/acp-structured-agent-definitions.ts
+  h_2ad930a47f0f31 28
+src/main/bots/bot-resume-context-wiring.test.ts
+  h_2ad930a47f0f31 12-15,66,79,86,136,155-156,194-201,209-213,227,299,365-388
+src/main/bots/bot-resume-events.test-fixture.ts
+  h_2ad930a47f0f31 1-70
+src/main/bots/bot-session-resume.test.ts
+  h_2ad930a47f0f31 91-93,207-232
+src/main/bots/bot-turn-context.ts
+  h_2ad930a47f0f31 82-83,93,166,169,171,173
+src/main/bots/bot-turn-given.ts
+  h_2ad930a47f0f31 32-33,95,101-106,136-139,144,176-177,179,204
+src/main/native-chat/agent-session-wire/acquisition/structured-agent-session-attach-orchestration.ts
+  h_2ad930a47f0f31 266-269,271-275
+src/main/native-chat/agent-session-wire/providers/structured-agent-definition.ts
+  h_2ad930a47f0f31 25-26
+src/main/native-chat/agent-session-wire/structured-agent-session-turn-context.ts
+  h_2ad930a47f0f31 58-59
+src/main/runtime/agent-session/records/agent-session-instructions-receipt.ts
+  h_2ad930a47f0f31 103,106-107,113
+src/main/runtime/agent-session/records/agent-session-record-command.ts
+  h_2ad930a47f0f31 104,212
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "f61a742c0eb2bfcb1d5ca9e00a0b709fa5b2f99e",
+  "prompts": {},
+  "humans": {
+    "h_2ad930a47f0f31": {
+      "author": "Parker <parker_adu@163.com>"
+    }
+  }
+}
