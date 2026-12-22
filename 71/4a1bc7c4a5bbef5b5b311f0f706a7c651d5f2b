@@ -33,7 +33,7 @@ src/renderer/src/components/bots/items/bot-items-view-state.ts
   s_8452d8e4377ae5::t_e695673382aff5 7,30-40,42-47,49-52,54
 src/renderer/src/components/bots/BotGroupItemsPanel.tsx
   s_8452d8e4377ae5::t_f0827c2e603270 386
-  h_2ad930a47f0f31 24-25,390-417
+  h_2ad930a47f0f31 24-25,24,26,62,115,121,132,233,383-384,386-417,390-417
   s_8452d8e4377ae5::t_e695673382aff5 383-385,387-389
   h_2ad930a47f0f31 21,26,62,72,115,121,132,233,268
 src/renderer/src/components/bots/items/bot-items-view-state.test.ts
