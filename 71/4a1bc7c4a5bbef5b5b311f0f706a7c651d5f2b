@@ -1,0 +1,94 @@
+src/renderer/src/i18n/locales/ja.json
+  h_2ad930a47f0f31 32430-32443
+src/shared/bots/bot-item-board-columns.test.ts
+  h_2ad930a47f0f31 1-74
+src/renderer/src/components/bots/items/BotItemRow.tsx
+  s_8452d8e4377ae5::t_bd9419a4958789 120-123
+src/renderer/src/i18n/locales/fr.json
+  h_2ad930a47f0f31 32753-32766
+src/renderer/src/components/bots/items/BotItemsBoard.tsx
+  s_8452d8e4377ae5::t_442b4eeca619f4 265
+  s_8452d8e4377ae5::t_bd9419a4958789 91,260
+  s_8452d8e4377ae5::t_e695673382aff5 30,244
+  h_2ad930a47f0f31 1-29,31-90,92-243,245-259,261-264,266-305
+src/renderer/src/components/bots/use-bot-group-items.tsx
+  h_2ad930a47f0f31 157-158,324,337-338,397-399,402-403
+src/renderer/src/components/bots/items/BotItemsViewToolbar.tsx
+  h_2ad930a47f0f31 1-137
+src/renderer/src/i18n/locales/ko.json
+  h_2ad930a47f0f31 32370-32383
+src/renderer/src/i18n/locales/de.json
+  h_2ad930a47f0f31 32126-32139
+src/renderer/src/components/bots/BotActivityPanel.tsx
+  h_2ad930a47f0f31 290,327,334-335,360-361
+src/renderer/src/i18n/locales/pt.json
+  h_2ad930a47f0f31 32684-32697
+src/renderer/src/i18n/locales/zh-Hant.json
+  h_2ad930a47f0f31 32175-32188
+src/renderer/src/store/slices/right-sidebar/right-sidebar-state.ts
+  h_2ad930a47f0f31 18-19,43,61,80-81
+src/renderer/src/components/bots/items/bot-items-view-state.ts
+  s_8452d8e4377ae5::t_f0827c2e603270 41,48,53
+  s_8452d8e4377ae5::t_e872927f4a0e6e 1-6,8-29
+  s_8452d8e4377ae5::t_e695673382aff5 7,30-40,42-47,49-52,54
+src/renderer/src/components/bots/BotGroupItemsPanel.tsx
+  s_8452d8e4377ae5::t_f0827c2e603270 386
+  h_2ad930a47f0f31 24-25,390-417
+  s_8452d8e4377ae5::t_e695673382aff5 383-385,387-389
+  h_2ad930a47f0f31 21,26,62,72,115,121,132,233,268
+src/renderer/src/components/bots/items/bot-items-view-state.test.ts
+  s_8452d8e4377ae5::t_e872927f4a0e6e 1-43
+src/renderer/src/components/bots/items/BotItemsBoard.fixture.tsx
+  h_2ad930a47f0f31 1-173,175-211
+  s_8452d8e4377ae5::t_442b4eeca619f4 174
+src/renderer/src/components/bots/items/use-bot-items-view-mode.ts
+  h_2ad930a47f0f31 1-38
+src/renderer/src/i18n/locales/zh.json
+  h_2ad930a47f0f31 32048-32061
+src/renderer/src/components/bots/items/BotItemBoardCard.tsx
+  h_2ad930a47f0f31 1-236
+src/renderer/src/components/bots/use-bot-group-members.ts
+  s_8452d8e4377ae5::t_936c7b7878f77a 3-10,15,39-50
+src/shared/bots/bot-item-board-columns.ts
+  h_2ad930a47f0f31 1-65
+src/renderer/src/i18n/locales/en.json
+  h_2ad930a47f0f31 34001-34014
+src/renderer/src/i18n/locales/es.json
+  h_2ad930a47f0f31 32986-32999
+src/renderer/src/i18n/locales/ru.json
+  h_2ad930a47f0f31 32945-32958
+src/renderer/src/i18n/locales/tr.json
+  h_2ad930a47f0f31 31662-31675
+src/renderer/src/components/bots/items/BotItemsSection.tsx
+  h_2ad930a47f0f31 15,17-18,85,174-176,184-203,205
+  s_8452d8e4377ae5::t_e695673382aff5 16,177-183
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "714a1bc7c4a5bbef5b5b311f0f706a7c651d5f2b",
+  "prompts": {},
+  "humans": {
+    "h_2ad930a47f0f31": {
+      "author": "Parker <parker_adu@163.com>"
+    }
+  },
+  "sessions": {
+    "s_8452d8e4377ae5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29c7b-0820-7b33-a048-eae3117e54ac",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": null
+    }
+  },
+  "trace_turns": {
+    "t_442b4eeca619f4": 3,
+    "t_936c7b7878f77a": 4,
+    "t_bd9419a4958789": 1,
+    "t_e695673382aff5": 4,
+    "t_e872927f4a0e6e": 4,
+    "t_f0827c2e603270": 4
+  }
+}
