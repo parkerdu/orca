@@ -1,0 +1,85 @@
+src/shared/bots/bot-item-board-columns.ts
+  h_2ad930a47f0f31 1-65
+src/renderer/src/i18n/locales/ja.json
+  h_2ad930a47f0f31 32462-32475
+src/renderer/src/i18n/locales/en.json
+  h_2ad930a47f0f31 34050-34063
+src/renderer/src/components/bots/use-bot-group-items.tsx
+  h_2ad930a47f0f31 151-152,319-320,383-384
+  h_2ad930a47f0f31 35,321-322
+src/shared/bots/bot-item-board-columns.test.ts
+  h_2ad930a47f0f31 1-74
+src/renderer/src/i18n/locales/ko.json
+  h_2ad930a47f0f31 32402-32415
+src/renderer/src/components/bots/items/BotItemsBoard.tsx
+  h_2ad930a47f0f31 1-162,164-304,311-312
+  h_2ad930a47f0f31 163,305-310
+src/renderer/src/lib/bot-catalog-snapshot.ts
+  h_2ad930a47f0f31 214
+src/renderer/src/components/bots/items/BotItemsViewToolbar.tsx
+  h_2ad930a47f0f31 1-137
+src/renderer/src/i18n/locales/zh-Hant.json
+  h_2ad930a47f0f31 32282-32295
+src/renderer/src/i18n/locales/tr.json
+  h_2ad930a47f0f31 31697-31710
+src/renderer/src/components/bots/items/BotItemsSection.tsx
+  h_2ad930a47f0f31 16-19,86,177-206,208
+src/renderer/src/components/bots/items/BotItemBoardCard.tsx
+  h_2ad930a47f0f31 1-236
+src/renderer/src/components/bots/items/use-bot-items-view-mode.ts
+  h_2ad930a47f0f31 1-38
+src/renderer/src/lib/bot-catalog-snapshot.test.ts
+  h_2ad930a47f0f31 1-39
+src/renderer/src/i18n/locales/pt.json
+  h_2ad930a47f0f31 32719-32732
+src/renderer/src/components/bots/BotActivityPanel.tsx
+  h_2ad930a47f0f31 308,345,356-357,382-383
+  h_2ad930a47f0f31 65,231-237
+src/renderer/src/components/bots/BotGroupItemsPanel.tsx
+  h_2ad930a47f0f31 22,25-27,55,65,121,126-128,130,141,243,278,377-382,387-392,394-406,410,412-414,416
+  h_2ad930a47f0f31 129,376,383-386,393,407-408,411
+src/renderer/src/components/bots/items/bot-items-view-state.test.ts
+  h_2ad930a47f0f31 1-43
+src/renderer/src/i18n/locales/ru.json
+  h_2ad930a47f0f31 32980-32993
+src/renderer/src/store/slices/right-sidebar/right-sidebar-state.ts
+  h_2ad930a47f0f31 18-19,43,61,80-81
+src/renderer/src/i18n/locales/es.json
+  h_2ad930a47f0f31 33017-33030
+src/renderer/src/components/bots/items/BotItemRow.tsx
+  h_2ad930a47f0f31 121-124
+src/renderer/src/i18n/locales/zh.json
+  h_2ad930a47f0f31 32083-32096
+src/renderer/src/components/bots/items/bot-items-view-state.ts
+  h_2ad930a47f0f31 1-54
+src/renderer/src/i18n/locales/fr.json
+  h_2ad930a47f0f31 32784-32797
+src/renderer/src/components/bots/items/BotItemsBoard.fixture.tsx
+  h_2ad930a47f0f31 1-10,12-106,108-113,115-125,127-144,146-148,150-209,211-219
+  h_2ad930a47f0f31 11,107,114,126,145,149,210
+src/renderer/src/components/bots/use-bot-group-members.ts
+  h_2ad930a47f0f31 3-10,14,16,40-51
+src/renderer/src/i18n/locales/de.json
+  h_2ad930a47f0f31 32158-32171
+src/renderer/src/components/bots/bot-group-closed-page-load.ts
+  h_2ad930a47f0f31 51,57,132-135,197-198,201,297-300
+src/renderer/src/components/bots/bot-group-item-views.ts
+  h_2ad930a47f0f31 1-44
+src/renderer/src/components/bots/items/use-bot-item-walk.ts
+  h_2ad930a47f0f31 13,15,55-83,92-97,114,116-118,141,163-164
+src/shared/bots/bot-item-walk.test.ts
+  h_2ad930a47f0f31 5,84-123
+src/shared/bots/bot-item-walk.ts
+  h_2ad930a47f0f31 4-5,14-15,28-29,31-42,86-88,92,98
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "e46a64887466113cc35b6070a4adf171d4eef3b3",
+  "prompts": {},
+  "humans": {
+    "h_2ad930a47f0f31": {
+      "author": "Parker <parker_adu@163.com>"
+    }
+  }
+}
