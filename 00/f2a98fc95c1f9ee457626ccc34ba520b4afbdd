@@ -1,0 +1,24 @@
+src/renderer/src/components/bots/BotGroupItemsPanel.tsx
+  s_638bb222a4fb6e::t_c119754b9d0736 22,25-27,56,66,122,140,242,277,376-408,410-414,416
+  s_638bb222a4fb6e::t_ce044868148487 127-129
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "00f2a98fc95c1f9ee457626ccc34ba520b4afbdd",
+  "prompts": {},
+  "sessions": {
+    "s_638bb222a4fb6e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a1fd-8c06-7690-9216-db18d25fca11",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Parker <parker_adu@163.com>"
+    }
+  },
+  "trace_turns": {
+    "t_c119754b9d0736": 10,
+    "t_ce044868148487": 10
+  }
+}
